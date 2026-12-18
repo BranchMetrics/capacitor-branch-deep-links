@@ -19,7 +19,7 @@ public class BranchDeepLinks: CAPPlugin, CAPBridgedPlugin {
 
         configureSceneLinks(handleSceneLinks: getConfig().getBoolean("handleSceneLinks", false))
 
-        Branch.getInstance().registerPluginName("Capacitor", version: "10.1.0")
+        Branch.getInstance().registerPluginName("Capacitor", version: "10.1.1")
     }
 
     // Under UIScene, iOS doesn't call the AppDelegate open URL / continue user activity methods, so

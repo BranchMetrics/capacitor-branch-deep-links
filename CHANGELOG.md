@@ -1,5 +1,10 @@
 Branch Capacitor SDK change log
 
+- 10.1.1
+  - Branch iOS SDK bumped to 3.15.1. 
+    - BranchSDK is now only updated on SPM as Cocoapods is read-only. To use latest version,  add `pod 'BranchSDK', :git => 'https://github.com/BranchMetrics/ios-branch-deep-linking-attribution.git', :commit => '734a6aa2fd390917f0fd7ac88d49c26ad74e62d8'` to app's Podfile.
+  - Branch Android SDK bumped to 5.22.2.
+
 - 10.1.0
   - iOS: support for apps using the UIScene lifecycle. With the new `capacitor.config` option `plugins.BranchDeepLinks.handleSceneLinks` set to `true`, the plugin forwards URI scheme and Universal Links that Capacitor's `SceneDelegateProxy` receives to Branch, including links that cold-start the app. Those apps then don't need Branch calls in `application(_:open:options:)` or `application(_:continue:restorationHandler:)`, which iOS doesn't call under scenes.
   - `handleSceneLinks` defaults to `false`. Leave it off if your SceneDelegate already passes links to Branch itself (through `BranchScene` or `Branch.getInstance()`), or each link is handled twice.
