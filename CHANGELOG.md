@@ -2,7 +2,7 @@ Branch Capacitor SDK change log
 
 - 10.1.1
   - Branch iOS SDK bumped to 3.15.1. 
-    - The CocoaPods trunk is read-only, so BranchSDK 3.15.1 isn't published there. To use latest version,  add `pod 'BranchSDK', :git => 'https://github.com/BranchMetrics/ios-branch-deep-linking-attribution.git', :commit => '734a6aa2fd390917f0fd7ac88d49c26ad74e62d8'` to app's Podfile.
+    - BranchSDK is now only updated on SPM as Cocoapods is read-only. To use latest version,  add `pod 'BranchSDK', :git => 'https://github.com/BranchMetrics/ios-branch-deep-linking-attribution.git', :commit => '734a6aa2fd390917f0fd7ac88d49c26ad74e62d8'` to app's Podfile.
   - Branch Android SDK bumped to 5.22.2.
 
 - 10.1.0
